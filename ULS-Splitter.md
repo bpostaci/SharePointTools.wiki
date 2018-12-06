@@ -21,3 +21,6 @@ Parameters:
   --help          Display this help screen.
 
   --version       Display version information.
+
+
+[DOWNLOAD NOW](https://github.com/bpostaci/SharePointTools/releases/download/1.0/ULS_Splitter_Release.rar)
