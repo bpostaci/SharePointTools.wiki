@@ -1,5 +1,5 @@
 This is a very small command-line program for spliting a single huge ULS file for multiple small parts.
-[Download](https://github.com/bpostaci/SharePointTools/releases/download/1.0/ULS-Splitter-Release.rar)
+[Download](https://github.com/bpostaci/SharePointTools/releases/download/1.1/ULS-Splitter-v1.1.rar)
 
 ![](https://github.com/bpostaci/SharePointTools/blob/master/ULS-Splitter.PNG)
 
@@ -23,4 +23,4 @@ Parameters:
 
   --version       Display version information.
 
-[Download](https://github.com/bpostaci/SharePointTools/releases/download/1.0/ULS-Splitter-Release.rar)
+[Download](https://github.com/bpostaci/SharePointTools/releases/download/1.1/ULS-Splitter-v1.1.rar)
